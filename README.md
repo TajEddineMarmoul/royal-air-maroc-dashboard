@@ -91,6 +91,17 @@ auth     = "StagePFA"
 name_of_python_exe = "server_dashboard"
 ```
 
+A sample `data/ram_flight_data.xlsx` is included so you can run the dashboard immediately with mock RAM flight data (500 flights, Jan–Mar 2026).
+
+### Default Admin Account
+
+| Field | Value |
+|-------|-------|
+| Email | `admin@ff.com` |
+| Password | `test` |
+
+Created automatically on first run by the database seed script (`dashboard/data_managers/unitializers/database_seed.py`).
+
 ## Usage
 
 ### Running the Server
